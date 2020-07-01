@@ -1,5 +1,4 @@
-Some of the features that are coming to the bot are listed on the [website] and in the bot itself, both feature lists on the website and from the bot are the same. If you want to see the list of features via the bot use the command **$features**. To see the entire list of features/commands that will be added in the future, look at the table below.
-
+Some of the features that are coming to the bot are listed on the [website] and in the bot itself, both feature lists on the website and from the bot are the same. If you want to see the list of features via the bot use the command **$features**. The entire list of features/commands that will be added in the future is listed in the table below.
 Feature | Description
 ------------ | -------------
 **Discord server** | I will be creating a discord bot for MikeBot at some point in the future.
