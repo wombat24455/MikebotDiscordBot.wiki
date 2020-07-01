@@ -1,0 +1,1 @@
+To return to the wiki home page click [here](https://github.com/wombat24455/MikebotDiscordBot/wiki)
