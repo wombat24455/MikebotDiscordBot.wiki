@@ -1,0 +1,11 @@
+## MikeBot commands
+You can either use the **$help** command to see the list of commands available or look at the table below. The table will get bigger as development continues and new commands are added.
+Command | Description
+------------ | -------------
+$ping | Replies with your current ping (might not be 100% accurate)
+$invite | Provides the link to add MikeBot to your server
+$info [query] | Tells you info about MikeBot. Available queries are all, version and uptime
+$del [num] | Deletes the amount of messages you tell it to delete (perm requirement still in the works)
+$features | Replies with some of the features coming to MikeBot in the future, most things shown are external features
+$website | Provides the link to the MikeBot website
+$servercount | Displays the number of servers mikebot is in at the moment
