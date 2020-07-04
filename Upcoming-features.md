@@ -10,5 +10,4 @@ Feature | Description
 
 ## Things that need fixing
 Below is a list of things that I will hopefully get to work on fixing when I get the time to.
-- $del command - Although this command is working, it does not currently require any permissions to use the command. TD;LR Anyone can use the command without needing perms
-- Possibly more
+- Nothing known needs fixing at the moment
