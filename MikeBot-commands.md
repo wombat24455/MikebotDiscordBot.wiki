@@ -9,3 +9,5 @@ $del [num] | Deletes the amount of messages you tell it to delete (perm requirem
 $features | Replies with some of the features coming to MikeBot in the future, most things shown are external features
 $website | Provides the link to the MikeBot website
 $servercount | Displays the number of servers MikeBot is in at the moment
+$say [args]| I'll say whatever you tell me to say like $say hi
+$roadmap | I send the link to my development roadmap
