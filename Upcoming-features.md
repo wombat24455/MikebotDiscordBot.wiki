@@ -2,8 +2,6 @@ Some of the features that are coming to the bot are listed on the [website] and 
 Feature | Description
 ------------ | -------------
 **Discord server** | I will be creating a discord bot for MikeBot at some point in the future.
-**$say command** | This command will make MikeBot to say whatever you tell it to say e.g. $say Hi.
-**$givmeme command** | MikeBot send a random meme from Reddit in the form of an embed.
 **$suggest command** | This command will allow you to make a suggestion about MikeBot, the message will be sent to a channel in the discord server where it can be reviewed.
 **$reportbug** | This command will be similar to the **$suggest** command where it allows you to report any bugs/broken features of MikeBot. Like the **$suggest** command, the contents of the message will be sent to a channel in the discord server.
 **Live server, user and channel count** | This feature is for the website, it will show the current number of servers MikeBot is in, the total number of users in those servers and the total number of channels in all of the servers MikeBot is in.
