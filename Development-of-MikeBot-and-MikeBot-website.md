@@ -1,6 +1,6 @@
 ## Development of MikeBot
-As MikeBot is only developed by one person (me), development of the bot will not be as fast as many other discord bots out there. I will be working on the bot a lot of the time so there might be an occasional restart of the bot either because I am working on a new feature or fixing an issue with a current feature.  
-I will be adding a suggestions or feedback command to MikeBot so you can send any suggestions or feedback through the bot which will be sent to the MikeBot discord server. As of right now I have not created a discord server for MikeBot yet as I am working on fixing and adding commands to MikeBot. For now just leave your suggestions/feedback [here](https://github.com/wombat24455/MikebotDiscordBot/issues).
+MikeBot is being developed by [Wombat](https://github.com/wombat24455), [Jacket-Chan](https://github.com/Jacket-Chan) and [Cwavs](https://github.com/Cwavs)
+~~As of right now we have not created a discord server for MikeBot yet~~ we are currently working on the discord server as we are working on fixing and adding commands to MikeBot. For now just leave your suggestions/feedback [here](https://github.com/wombat24455/MikebotDiscordBot/issues) you can also use **>$suggest** to send feedback to us.
 
 ## Development of MikeBot website
-I will be working on the website along side the bot itself but the website will not be updated as quickly as I can with MikeBot as GitHub will only allow me to push 10 commits an hour to the website.
+We will be working on the website along side MikeBot but the website will not be updated as quickly as MikeBot will be as GitHub will only allow 10 commits an hour to the website.
