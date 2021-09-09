@@ -1,6 +1,7 @@
 ## MikeBot commands
 
 You can either use the **>$help** command to see the list of commands available or look at the table below. The table will get bigger as development continues and new commands are added.
+
 Command | Description
 ------------ | -------------
 **>$invite** | Provides the link to add MikeBot to your server
