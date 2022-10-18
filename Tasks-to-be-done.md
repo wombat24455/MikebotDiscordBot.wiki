@@ -1,10 +1,6 @@
 ## Tasks to be done
-- [x] Get bot online 24/7
-- [x] Create website for MikeBot
-- [x] Make **$del** command require manage message perms to use it
-- [ ] Get website fully functional
-- [x] Create discord server for MikeBot
-- [ ] Get server count, user count and channel count on website to work (part of task 4)
+- [ ] Rewrite entire bot
+
 
 ## Things that needs further developing
 - Bot Website
